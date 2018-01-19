@@ -1,13 +1,13 @@
-## Getting Started
+## 2015级硕士研究生
 
 * [Getting Started with Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
     * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
 
-## Migration Guide
+## 2016级硕士研究生
 
-* [3.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-3.0-Migration-Guide)
+* [赵冀星](https://github.com/TotoroSong/iPso/wiki/%E8%B5%B5%E5%86%80%E6%98%9F)
 * [2.0 Migration Guide](https://github.com/onevcat/Kingfisher/wiki/Kingfisher-2.0-Migration-Guide)
 
 ## Communication
@@ -20,8 +20,3 @@
 ## Information
 
 * [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
-
-作者：EyreFree
-链接：https://juejin.im/post/5a3216c8f265da43333e6b54
-来源：掘金
-著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
