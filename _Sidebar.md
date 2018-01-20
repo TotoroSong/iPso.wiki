@@ -3,5 +3,6 @@
 * [舒晴川](https://github.com/TotoroSong/iPso/wiki/%E8%88%92%E6%99%B4%E5%B7%9D)
 * [丁晋](https://github.com/TotoroSong/iPso/wiki/%E4%B8%81%E6%99%8B)
 * [汪赛](https://github.com/TotoroSong/iPso/wiki/%E6%B1%AA%E8%B5%9B)
+* [苏金朔](https://github.com/TotoroSong/iPso/wiki/%E6%B1%AA%E8%B5%9B)
 ## [2016级硕士研究生](https://github.com/TotoroSong/iPso/wiki/2016级硕士研究生)
 * [赵冀星](https://github.com/TotoroSong/iPso/wiki/%E8%B5%B5%E5%86%80%E6%98%9F)
