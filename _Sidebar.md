@@ -9,3 +9,4 @@
 * [苏金朔](https://github.com/TotoroSong/iPso/wiki/%E8%8B%8F%E9%87%91%E6%9C%94)
 ## [2016级硕士研究生](https://github.com/TotoroSong/iPso/wiki/2016级硕士研究生)
 * [赵冀星](https://github.com/TotoroSong/iPso/wiki/%E8%B5%B5%E5%86%80%E6%98%9F)
+* [苏懿](https://github.com/TotoroSong/iPso/wiki/%E8%8B%8F%E6%87%BF)
