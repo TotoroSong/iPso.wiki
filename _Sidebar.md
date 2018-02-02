@@ -7,6 +7,7 @@
 * [凌俊炜](https://github.com/TotoroSong/iPso/wiki/%E5%87%8C%E4%BF%8A%E7%82%9C)
 * [甘一夫](https://github.com/TotoroSong/iPso/wiki/%E7%94%98%E4%B8%80%E5%A4%AB)
 * [苏金朔](https://github.com/TotoroSong/iPso/wiki/%E8%8B%8F%E9%87%91%E6%9C%94)
+* [刁哲伟](https://github.com/TotoroSong/iPso/wiki/%E5%88%81%E5%93%B2%E4%BC%9F)
 ## [2016级硕士研究生](https://github.com/TotoroSong/iPso/wiki/2016级硕士研究生)
 * [赵冀星](https://github.com/TotoroSong/iPso/wiki/%E8%B5%B5%E5%86%80%E6%98%9F)
 * [苏懿](https://github.com/TotoroSong/iPso/wiki/%E8%8B%8F%E6%87%BF)
