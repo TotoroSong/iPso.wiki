@@ -12,3 +12,4 @@
 * [赵冀星](https://github.com/TotoroSong/iPso/wiki/%E8%B5%B5%E5%86%80%E6%98%9F)  
 ## [2017级硕士研究生](https://github.com/TotoroSong/iPso/wiki/2017级硕士研究生)
 * [苏懿](https://github.com/TotoroSong/iPso/wiki/%E8%8B%8F%E6%87%BF)
+* [莫新梅](https://github.com/TotoroSong/iPso/wiki/%E8%8E%AB%E6%96%B0%E6%A2%85)
